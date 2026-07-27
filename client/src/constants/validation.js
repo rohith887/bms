@@ -1,0 +1,2 @@
+export const MIN_REMARKS_LENGTH = 10;
+export const MIN_FAILURE_REASON_LENGTH = 20;

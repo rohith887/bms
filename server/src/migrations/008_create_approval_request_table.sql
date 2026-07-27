@@ -1,0 +1,23 @@
+CREATE TABLE IF NOT EXISTS approval_request (
+  Approval_Request_ID  INT           NOT NULL AUTO_INCREMENT,
+  Requested_By_User_ID INT           NOT NULL,
+  Approved_By_User_ID  INT           NULL,
+  Status               ENUM('PENDING','APPROVED','REJECTED','CANCELLED') NOT NULL DEFAULT 'PENDING',
+  Operation_Type       VARCHAR(50)   NOT NULL,
+  Target_Entity        VARCHAR(50)   NOT NULL,
+  Target_ID            VARCHAR(50)   NULL,
+  Request_Payload      JSON          NOT NULL,
+  Reason_For_Change    VARCHAR(500)  NULL,
+  Approval_Reason      VARCHAR(500)  NULL,
+  Electronic_Signature JSON          NULL,
+  Created_At           DATETIME      NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  Updated_At           DATETIME      NULL ON UPDATE CURRENT_TIMESTAMP,
+  Expires_At           DATETIME      NULL,
+  PRIMARY KEY (Approval_Request_ID),
+  INDEX idx_apr_status (Status),
+  INDEX idx_apr_requested_by (Requested_By_User_ID),
+  INDEX idx_apr_approved_by (Approved_By_User_ID),
+  INDEX idx_apr_operation_target (Operation_Type, Target_Entity, Target_ID),
+  CONSTRAINT fk_apr_requested_by FOREIGN KEY (Requested_By_User_ID) REFERENCES user_master(User_ID),
+  CONSTRAINT fk_apr_approved_by  FOREIGN KEY (Approved_By_User_ID)  REFERENCES user_master(User_ID)
+);

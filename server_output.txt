@@ -1,0 +1,2331 @@
+20:38:03 [34mdebug[39m CORS configured for origins: http://localhost:5173, http://192.168.0.128:5173
+20:38:03 [32minfo[39m SLA monitor started
+20:38:03 [32minfo[39m PBLMS API server started
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [32minfo[39m SLA check: BIN_IDLE
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [32minfo[39m SLA check: STALE_REINSPECTION
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [32minfo[39m SLA check: LOADING_OVERDUE
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [32minfo[39m SLA check: STALE_SESSION
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [34mdebug[39m Executing stored procedure
+20:39:03 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [32minfo[39m Alert created
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [34mdebug[39m New database connection established
+20:39:03 [34mdebug[39m Database connection acquired from pool
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:03 [32minfo[39m Stored procedure executed successfully
+20:39:03 [34mdebug[39m Database connection released back to pool
+20:39:03 [32minfo[39m Alert created
+20:39:04 [32minfo[39m Stored procedure executed successfully
+20:39:04 [34mdebug[39m Database connection released back to pool
+20:39:04 [32minfo[39m Alert created
+20:39:04 [32minfo[39m Stored procedure executed successfully
+20:39:04 [34mdebug[39m Database connection released back to pool
+20:39:04 [32minfo[39m Alert created
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Database connection acquired from pool
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [32minfo[39m SLA check: BIN_IDLE
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [32minfo[39m SLA check: LOADING_OVERDUE
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [32minfo[39m SLA check: STALE_SESSION
+20:40:03 [34mdebug[39m Executing stored procedure
+20:40:03 [32minfo[39m SLA check: STALE_REINSPECTION
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:40:03 [32minfo[39m Stored procedure executed successfully
+20:40:03 [34mdebug[39m Database connection released back to pool
+20:40:03 [32minfo[39m Alert created
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [32minfo[39m SLA check: STALE_SESSION
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [32minfo[39m SLA check: LOADING_OVERDUE
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [32minfo[39m SLA check: STALE_REINSPECTION
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Database connection acquired from pool
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [34mdebug[39m Executing stored procedure
+20:41:03 [32minfo[39m SLA check: BIN_IDLE
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:41:03 [32minfo[39m Stored procedure executed successfully
+20:41:03 [34mdebug[39m Database connection released back to pool
+20:41:03 [32minfo[39m Alert created
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [32minfo[39m SLA check: STALE_SESSION
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [32minfo[39m SLA check: LOADING_OVERDUE
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [32minfo[39m SLA check: STALE_REINSPECTION
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Database connection acquired from pool
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [34mdebug[39m Executing stored procedure
+20:42:03 [32minfo[39m SLA check: BIN_IDLE
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:42:03 [32minfo[39m Stored procedure executed successfully
+20:42:03 [34mdebug[39m Database connection released back to pool
+20:42:03 [32minfo[39m Alert created
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [32minfo[39m SLA check: STALE_SESSION
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [32minfo[39m SLA check: STALE_REINSPECTION
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [32minfo[39m SLA check: LOADING_OVERDUE
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Database connection acquired from pool
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [34mdebug[39m Executing stored procedure
+20:43:03 [32minfo[39m SLA check: BIN_IDLE
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:43:03 [32minfo[39m Stored procedure executed successfully
+20:43:03 [34mdebug[39m Database connection released back to pool
+20:43:03 [32minfo[39m Alert created
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [32minfo[39m SLA check: LOADING_OVERDUE
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [32minfo[39m SLA check: STALE_REINSPECTION
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [32minfo[39m SLA check: STALE_SESSION
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Database connection acquired from pool
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [34mdebug[39m Executing stored procedure
+20:44:03 [32minfo[39m SLA check: BIN_IDLE
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:44:03 [32minfo[39m Stored procedure executed successfully
+20:44:03 [34mdebug[39m Database connection released back to pool
+20:44:03 [32minfo[39m Alert created
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [32minfo[39m SLA check: STALE_SESSION
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Database connection acquired from pool
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [32minfo[39m SLA check: BIN_IDLE
+20:45:05 [34mdebug[39m Executing stored procedure
+20:45:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:45:05 [32minfo[39m Stored procedure executed successfully
+20:45:05 [34mdebug[39m Database connection released back to pool
+20:45:05 [32minfo[39m Alert created
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [32minfo[39m SLA check: STALE_SESSION
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Database connection acquired from pool
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [34mdebug[39m Executing stored procedure
+20:46:05 [32minfo[39m SLA check: BIN_IDLE
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:46:05 [32minfo[39m Stored procedure executed successfully
+20:46:05 [34mdebug[39m Database connection released back to pool
+20:46:05 [32minfo[39m Alert created
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [32minfo[39m SLA check: STALE_SESSION
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Database connection acquired from pool
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [34mdebug[39m Executing stored procedure
+20:47:05 [32minfo[39m SLA check: BIN_IDLE
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:47:05 [32minfo[39m Stored procedure executed successfully
+20:47:05 [34mdebug[39m Database connection released back to pool
+20:47:05 [32minfo[39m Alert created
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [32minfo[39m SLA check: STALE_SESSION
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Database connection acquired from pool
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [34mdebug[39m Executing stored procedure
+20:48:05 [32minfo[39m SLA check: BIN_IDLE
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:48:05 [32minfo[39m Stored procedure executed successfully
+20:48:05 [34mdebug[39m Database connection released back to pool
+20:48:05 [32minfo[39m Alert created
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [32minfo[39m SLA check: STALE_SESSION
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Database connection acquired from pool
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [34mdebug[39m Executing stored procedure
+20:49:05 [32minfo[39m SLA check: BIN_IDLE
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:49:05 [32minfo[39m Stored procedure executed successfully
+20:49:05 [34mdebug[39m Database connection released back to pool
+20:49:05 [32minfo[39m Alert created
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [32minfo[39m SLA check: STALE_SESSION
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Database connection acquired from pool
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [34mdebug[39m Executing stored procedure
+20:50:05 [32minfo[39m SLA check: BIN_IDLE
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:50:05 [32minfo[39m Stored procedure executed successfully
+20:50:05 [34mdebug[39m Database connection released back to pool
+20:50:05 [32minfo[39m Alert created
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [32minfo[39m SLA check: STALE_SESSION
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Database connection acquired from pool
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [34mdebug[39m Executing stored procedure
+20:51:05 [32minfo[39m SLA check: BIN_IDLE
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:51:05 [32minfo[39m Stored procedure executed successfully
+20:51:05 [34mdebug[39m Database connection released back to pool
+20:51:05 [32minfo[39m Alert created
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [32minfo[39m SLA check: STALE_SESSION
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Database connection acquired from pool
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [34mdebug[39m Executing stored procedure
+20:52:05 [32minfo[39m SLA check: BIN_IDLE
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:52:05 [32minfo[39m Stored procedure executed successfully
+20:52:05 [34mdebug[39m Database connection released back to pool
+20:52:05 [32minfo[39m Alert created
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [32minfo[39m SLA check: STALE_SESSION
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Database connection acquired from pool
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [34mdebug[39m Executing stored procedure
+20:53:05 [32minfo[39m SLA check: BIN_IDLE
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:05 [32minfo[39m Stored procedure executed successfully
+20:53:05 [34mdebug[39m Database connection released back to pool
+20:53:05 [32minfo[39m Alert created
+20:53:55 [32minfo[39m [c6ac573c] GET /v1/risk/dashboard/kpis null nullms
+20:53:55 [34mdebug[39m Database connection acquired from pool
+20:53:55 [33mwarn[39m [c6ac573c] GET /v1/risk/dashboard/kpis 404 4ms
+20:53:55 [34mdebug[39m Database connection acquired from pool
+20:53:55 [34mdebug[39m Database connection released back to pool
+20:53:55 [34mdebug[39m Database connection released back to pool
+20:53:55 [32minfo[39m [9b1eda9e] GET /v1/masters/risk-types null nullms
+20:53:55 [34mdebug[39m Database connection acquired from pool
+20:53:55 [33mwarn[39m [9b1eda9e] GET /v1/masters/risk-types 404 2ms
+20:53:55 [34mdebug[39m Database connection acquired from pool
+20:53:55 [34mdebug[39m Database connection released back to pool
+20:53:55 [34mdebug[39m Database connection released back to pool
+20:53:56 [32minfo[39m [81cc1054] GET /v1/risk null nullms
+20:53:56 [34mdebug[39m Database connection acquired from pool
+20:53:56 [33mwarn[39m [81cc1054] GET /v1/risk 404 2ms
+20:53:56 [34mdebug[39m Database connection acquired from pool
+20:53:56 [34mdebug[39m Database connection released back to pool
+20:53:56 [34mdebug[39m Database connection released back to pool
+20:54:00 [32minfo[39m [9bb007cf] GET / null nullms
+20:54:00 [34mdebug[39m Database connection acquired from pool
+20:54:00 [33mwarn[39m [9bb007cf] GET / 404 1ms
+20:54:00 [34mdebug[39m Database connection acquired from pool
+20:54:00 [34mdebug[39m Database connection released back to pool
+20:54:00 [34mdebug[39m Database connection released back to pool
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [32minfo[39m SLA check: LOADING_OVERDUE
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [32minfo[39m SLA check: UNLOADING_OVERDUE
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [32minfo[39m SLA check: CLEANING_OVERDUE
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [32minfo[39m SLA check: STALE_REINSPECTION
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [32minfo[39m SLA check: STALE_SESSION
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Database connection acquired from pool
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [34mdebug[39m Executing stored procedure
+20:54:05 [32minfo[39m SLA check: BIN_IDLE
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:05 [32minfo[39m Stored procedure executed successfully
+20:54:05 [34mdebug[39m Database connection released back to pool
+20:54:05 [32minfo[39m Alert created
+20:54:10 [32minfo[39m [739b1fba] GET /health null nullms
+20:54:10 [34mdebug[39m Database connection acquired from pool
+20:54:10 [33mwarn[39m [739b1fba] GET /health 404 2ms
+20:54:10 [34mdebug[39m Database connection acquired from pool
+20:54:10 [34mdebug[39m Database connection released back to pool
+20:54:10 [34mdebug[39m Database connection released back to pool

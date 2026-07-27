@@ -1,0 +1,35 @@
+const express = require('express');
+const router = express.Router();
+
+router.use('/health', require('./health.routes'));
+router.use('/v1/auth', require('./auth.routes'));
+router.use('/v1/masters', require('./master.routes'));
+router.use('/v1/bins', require('./bin.routes'));
+router.use('/v1/workflow', require('./workflow.routes'));
+router.use('/v1/loading', require('./loading.routes'));
+router.use('/v1/unloading', require('./unloading.routes'));
+router.use('/v1/cleaning', require('./cleaning.routes'));
+router.use('/v1/qa', require('./qa.routes'));
+router.use('/v1/dashboard', require('./dashboard.routes'));
+router.use('/v1/alerts', require('./alert.routes'));
+router.use('/v1/reports', require('./report.routes'));
+router.use('/v1/audit', require('./audit.routes'));
+router.use('/v1/audit/integrity', require('./auditIntegrity.routes'));
+router.use('/v1/logs', require('./systemLog.routes'));
+router.use('/v1/users', require('./users.routes'));
+router.use('/v1/sessions', require('./session.routes'));
+router.use('/v1/bin-summary', require('./binSummary.routes'));
+router.use('/v1/security', require('./securityDashboard.routes'));
+router.use('/v1/approval', require('./approval.routes'));
+router.use('/v1/qualification', require('./qualification.routes'));
+router.use('/v1/calibration', require('./calibration.routes'));
+router.use('/v1/pm', require('./pm.routes'));
+router.use('/v1/change-control', require('./changeControl.routes'));
+router.use('/v1/deviation', require('./deviation.routes'));
+router.use('/v1/capa', require('./capa.routes'));
+router.use('/v1/risk', require('./risk.routes'));
+router.use('/v1/documents', require('./document.routes'));
+router.use('/v1/manager-override', require('./managerOverride.routes'));
+router.use('/v1/delegation', require('./operatorDelegation.routes'));
+
+module.exports = router;
